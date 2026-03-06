@@ -12,3 +12,6 @@ this website: https://www.azdanov.dev/articles/2025/how-to-create-a-virtual-disp
 
 this Reddit post:
 https://www.reddit.com/r/linux_gaming/s/vIYgOVs7Yp
+
+## Download
+To download click the "[steamdeckedid](steamdeckedid)" file in the repository contents then click the download icon to download the raw file.
